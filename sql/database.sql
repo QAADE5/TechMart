@@ -2,7 +2,11 @@
 
 -- Create Database
 CREATE DATABASE TechMart;
+GO
+    
+-- Use Database
 USE TechMart;
+GO
 
 -- 1. Categories Table
 CREATE TABLE Categories (
@@ -168,4 +172,5 @@ INSERT INTO OrderItems (OrderID, ProductID, Quantity, UnitPrice) VALUES
 -- Order 15 (Lucy Thomas): Tablet + Mouse
 (15, 10, 1, 649.99), -- Samsung Galaxy Tab S9
 (15, 13, 1, 89.99);  -- Logitech MX Master 3
+
 
