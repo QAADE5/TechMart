@@ -14,6 +14,7 @@ CREATE TABLE Categories (
     CategoryName VARCHAR(50) NOT NULL,
     Description VARCHAR(255)
 );
+GO
 
 -- 2. Products Table  
 CREATE TABLE Products (
@@ -25,6 +26,7 @@ CREATE TABLE Products (
     Brand VARCHAR(50),
     FOREIGN KEY (CategoryID) REFERENCES Categories(CategoryID)
 );
+GO
 
 -- 3. Customers Table
 CREATE TABLE Customers (
@@ -38,6 +40,7 @@ CREATE TABLE Customers (
     Country VARCHAR(50) DEFAULT 'UK',
     JoinDate DATE DEFAULT GETDATE()
 );
+GO
 
 -- 4. Orders Table
 CREATE TABLE Orders (
@@ -48,6 +51,7 @@ CREATE TABLE Orders (
     OrderStatus VARCHAR(20) DEFAULT 'Pending',
     FOREIGN KEY (CustomerID) REFERENCES Customers(CustomerID)
 );
+GO
 
 -- 5. OrderItems Table
 CREATE TABLE OrderItems (
@@ -59,6 +63,7 @@ CREATE TABLE OrderItems (
     FOREIGN KEY (OrderID) REFERENCES Orders(OrderID),
     FOREIGN KEY (ProductID) REFERENCES Products(ProductID)
 );
+GO
 
 -- INSERT SAMPLE DATA
 
@@ -173,4 +178,4 @@ INSERT INTO OrderItems (OrderID, ProductID, Quantity, UnitPrice) VALUES
 (15, 10, 1, 649.99), -- Samsung Galaxy Tab S9
 (15, 13, 1, 89.99);  -- Logitech MX Master 3
 
-
+-- END
