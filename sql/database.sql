@@ -1,7 +1,22 @@
 -- TechMart E-commerce Database Setup
 
+-- Change to Master
+USE master;
+GO
+
+-- Drop the database if it exists
+IF EXISTS (SELECT name FROM sys.databases WHERE name = N'TechMart')
+BEGIN
+  ALTER DATABASE TechMart SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+  DROP DATABASE TechMart;
+END
+GO
+
 -- Create Database
 CREATE DATABASE TechMart;
+GO
+
+ALTER AUTHORIZATION ON DATABASE::TechMart TO sa;
 GO
     
 -- Use Database
