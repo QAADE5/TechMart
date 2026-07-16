@@ -3,8 +3,7 @@
 **Learning Objectives:**
 - Load and explore messy data with pandas
 - Apply common data cleaning techniques
-- Connect Python to SQL databases
-- Understand how Python complements SQL in data pipelines
+- Add useful business-focused columns to a dataframe
 
 Let's clean up TechMart's messy data!
 
