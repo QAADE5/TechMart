@@ -27,7 +27,7 @@ GO
 CREATE TABLE Categories (
     CategoryID INT PRIMARY KEY IDENTITY(1,1),
     CategoryName VARCHAR(50) NOT NULL,
-    Description VARCHAR(255)
+    [Description] VARCHAR(255)
 );
 GO
 
