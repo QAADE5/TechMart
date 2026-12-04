@@ -52,9 +52,9 @@ def clean_date_solution(date_str):
     if pd.isna(date_str):
         return None
     
-    # Handle "March 2024" format
-    if 'March 2024' in str(date_str):
-        return pd.to_datetime('2024-03-01')
+    # Handle "March 2026" format
+    if 'March 2026' in str(date_str):
+        return pd.to_datetime('2026-03-01')
     
     # Try to parse other formats
     return pd.to_datetime(date_str, dayfirst=True, errors='coerce')

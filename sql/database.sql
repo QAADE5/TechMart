@@ -118,39 +118,39 @@ INSERT INTO Products (ProductName, CategoryID, Price, StockQuantity, Brand) VALU
 
 -- Customers
 INSERT INTO Customers (FirstName, LastName, Email, Phone, City, Region, Country, JoinDate) VALUES 
-('James', 'Smith', 'james.smith@email.com', '07700123456', 'London', 'England', 'UK', '2024-01-15'),
-('Sarah', 'Johnson', 'sarah.j@email.com', '07700234567', 'Manchester', 'England', 'UK', '2024-02-03'),
-('David', 'Williams', 'david.williams@email.com', '07700345678', 'Birmingham', 'England', 'UK', '2024-01-28'),
-('Emma', 'Brown', 'emma.brown@email.com', '07700456789', 'Leeds', 'England', 'UK', '2024-03-12'),
-('Michael', 'Jones', 'michael.jones@email.com', '07700567890', 'Liverpool', 'England', 'UK', '2024-02-20'),
-('Sophie', 'Davis', 'sophie.davis@email.com', '07700678901', 'Edinburgh', 'Scotland', 'UK', '2024-01-08'),
-('Oliver', 'Miller', 'oliver.miller@email.com', '07700789012', 'Glasgow', 'Scotland', 'UK', '2024-03-05'),
-('Jessica', 'Wilson', 'jessica.wilson@email.com', '07700890123', 'Cardiff', 'Wales', 'UK', '2024-02-14'),
-('Thomas', 'Moore', 'thomas.moore@email.com', '07700901234', 'Belfast', 'Northern Ireland', 'UK', '2024-01-30'),
-('Charlotte', 'Taylor', 'charlotte.taylor@email.com', '07701012345', 'Bristol', 'England', 'UK', '2024-03-18'),
-('Daniel', 'Anderson', 'daniel.anderson@email.com', '07701123456', 'Newcastle', 'England', 'UK', '2024-02-07'),
-('Lucy', 'Thomas', 'lucy.thomas@email.com', '07701234567', 'Nottingham', 'England', 'UK', '2024-01-25'),
-('Ryan', 'Jackson', 'ryan.jackson@email.com', '07701345678', 'Sheffield', 'England', 'UK', '2024-03-01'),
-('Amy', 'White', 'amy.white@email.com', '07701456789', 'Leicester', 'England', 'UK', '2024-02-28'),
-('Jack', 'Harris', 'jack.harris@email.com', '07701567890', 'Coventry', 'England', 'UK', '2024-01-12');
+('James', 'Smith', 'james.smith@email.com', '07700123456', 'London', 'England', 'UK', '2026-01-15'),
+('Sarah', 'Johnson', 'sarah.j@email.com', '07700234567', 'Manchester', 'England', 'UK', '2026-02-03'),
+('David', 'Williams', 'david.williams@email.com', '07700345678', 'Birmingham', 'England', 'UK', '2026-01-28'),
+('Emma', 'Brown', 'emma.brown@email.com', '07700456789', 'Leeds', 'England', 'UK', '2026-03-12'),
+('Michael', 'Jones', 'michael.jones@email.com', '07700567890', 'Liverpool', 'England', 'UK', '2026-02-20'),
+('Sophie', 'Davis', 'sophie.davis@email.com', '07700678901', 'Edinburgh', 'Scotland', 'UK', '2026-01-08'),
+('Oliver', 'Miller', 'oliver.miller@email.com', '07700789012', 'Glasgow', 'Scotland', 'UK', '2026-03-05'),
+('Jessica', 'Wilson', 'jessica.wilson@email.com', '07700890123', 'Cardiff', 'Wales', 'UK', '2026-02-14'),
+('Thomas', 'Moore', 'thomas.moore@email.com', '07700901234', 'Belfast', 'Northern Ireland', 'UK', '2026-01-30'),
+('Charlotte', 'Taylor', 'charlotte.taylor@email.com', '07701012345', 'Bristol', 'England', 'UK', '2026-03-18'),
+('Daniel', 'Anderson', 'daniel.anderson@email.com', '07701123456', 'Newcastle', 'England', 'UK', '2026-02-07'),
+('Lucy', 'Thomas', 'lucy.thomas@email.com', '07701234567', 'Nottingham', 'England', 'UK', '2026-01-25'),
+('Ryan', 'Jackson', 'ryan.jackson@email.com', '07701345678', 'Sheffield', 'England', 'UK', '2026-03-01'),
+('Amy', 'White', 'amy.white@email.com', '07701456789', 'Leicester', 'England', 'UK', '2026-02-28'),
+('Jack', 'Harris', 'jack.harris@email.com', '07701567890', 'Coventry', 'England', 'UK', '2026-01-12');
 
 -- Orders
 INSERT INTO Orders (CustomerID, OrderDate, TotalAmount, OrderStatus) VALUES 
-(1, '2024-03-01', 1548.99, 'Delivered'),
-(2, '2024-03-02', 749.99, 'Delivered'),
-(3, '2024-03-03', 1179.98, 'Shipped'),
-(1, '2024-03-05', 338.99, 'Delivered'),
-(4, '2024-03-07', 999.99, 'Processing'),
-(5, '2024-03-08', 629.98, 'Delivered'),
-(6, '2024-03-10', 1348.00, 'Shipped'),
-(2, '2024-03-12', 89.99, 'Delivered'),
-(7, '2024-03-14', 479.99, 'Processing'),
-(8, '2024-03-15', 909.98, 'Delivered'),
-(9, '2024-03-16', 249.00, 'Shipped'),
-(3, '2024-03-18', 79.99, 'Delivered'),
-(10, '2024-03-20', 1299.99, 'Processing'),
-(11, '2024-03-21', 549.99, 'Delivered'),
-(12, '2024-03-22', 719.98, 'Shipped');
+(1, '2026-03-01', 1548.99, 'Delivered'),
+(2, '2026-03-02', 749.99, 'Delivered'),
+(3, '2026-03-03', 1179.98, 'Shipped'),
+(1, '2026-03-05', 338.99, 'Delivered'),
+(4, '2026-03-07', 999.99, 'Processing'),
+(5, '2026-03-08', 629.98, 'Delivered'),
+(6, '2026-03-10', 1348.00, 'Shipped'),
+(2, '2026-03-12', 89.99, 'Delivered'),
+(7, '2026-03-14', 479.99, 'Processing'),
+(8, '2026-03-15', 909.98, 'Delivered'),
+(9, '2026-03-16', 249.00, 'Shipped'),
+(3, '2026-03-18', 79.99, 'Delivered'),
+(10, '2026-03-20', 1299.99, 'Processing'),
+(11, '2026-03-21', 549.99, 'Delivered'),
+(12, '2026-03-22', 719.98, 'Shipped');
 
 -- OrderItems
 INSERT INTO OrderItems (OrderID, ProductID, Quantity, UnitPrice) VALUES 

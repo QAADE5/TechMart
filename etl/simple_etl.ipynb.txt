@@ -162,8 +162,8 @@ print("Prices cleaned and converted to numbers!")
 # Cell 10: [Code] - Transformation 4: Add business value
 print("\n--- Transformation 4: Add useful business columns ---")
 
-# Add order month (simple version - all March 2024)
-df_clean['Order_Month'] = 'March 2024'
+# Add order month (simple version - all March 2026)
+df_clean['Order_Month'] = 'March 2026'
 
 # Flag expensive items
 df_clean['High_Value_Item'] = df_clean['Price_Clean'] > 500
